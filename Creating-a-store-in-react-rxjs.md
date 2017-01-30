@@ -1,5 +1,3 @@
-# Creating a store in react-rxjs
-
 Content:
 
 1. How React+Redux works

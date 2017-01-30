@@ -2,7 +2,7 @@
 
 1. Action creator(s)
 2. Reducer(s)
-3. Mapping code in the component
+3. Mapping code on the component
 
 For ex: 
 

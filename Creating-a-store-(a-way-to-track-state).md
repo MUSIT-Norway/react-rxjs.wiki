@@ -59,11 +59,11 @@ However, there is not guarantee that the switch case matches the action types co
 
 stuffStore.js:
 ```
-import { createActions, createStore } from 'react-rxjs/dist/RxStore';
+import { createAction, createStore } from 'react-rxjs/dist/RxStore';
 
-const actions = createActions('setStuffId$');
+export const setStuffId$ = createAction('setStuffId$');
 
-const reducer$ = actions.setStuffId.map((stuffId) => (state) => ({...state, stuffId}));
+const reducer$ = setStuffId$.map((stuffId) => (state) => ({...state, stuffId}));
 
 export default createStore('stuffStore', reducer$, Observable.of({ stuffId: null}));
 ```
@@ -71,7 +71,7 @@ export default createStore('stuffStore', reducer$, Observable.of({ stuffId: null
 We map stuffStore like this:
 
 ```
-import stuffStore$, { setStuffId } from './stuffStore.js';
+import stuffStore$, { setStuffId$ } from './stuffStore.js';
 import inject from 'react-rxjs/dist/RxInject';
 
 const StuffComponent = (props) => (

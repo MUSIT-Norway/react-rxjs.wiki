@@ -63,7 +63,9 @@ Some developers combine the first two parts, but they are mutual unaware of each
 
 However, there is not guarantee that the switch case matches the action types correctly. It is also easy to make mistakes and mutate the state.
 
-### In this library, we create an RxJS stream in the following way:
+### 2. How React+RxJS works
+
+In this library, we create an RxJS stream in the following way:
 
 stuffStore.js:
 ```

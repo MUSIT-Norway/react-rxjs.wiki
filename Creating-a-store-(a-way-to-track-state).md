@@ -1,4 +1,14 @@
-### In react-redux, you will usually have three parts for tracking and updating application state:
+# Creating a store in react-rxjs
+
+Content:
+
+1. How React+Redux works
+2. How React+RxJS works
+
+
+### 1. How Redux works
+
+In react-redux, you will usually have three parts for tracking and updating application state:
 
 1. Action creator(s)
 2. Reducer(s)

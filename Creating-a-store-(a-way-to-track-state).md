@@ -6,7 +6,7 @@
 
 For ex: 
 
-1. actions.js:
+#### 1. actions.js:
 ```
 export const SET_STUFF_ID = 'app/name/space/SET_STUFF_ID';
 
@@ -17,7 +17,7 @@ export const setStuffId = (stuffId: number) => {
   };
 };
 ```
-2. reducer.js:
+#### 2. reducer.js:
 ```
 import { SET_STUFF_ID } from './actions.js';
 
@@ -33,7 +33,7 @@ export default (state = {}, action = {}) => {
   }
 }
 ```
-3. Mapping code on the component:
+#### 3. Mapping code on the component:
 ```
 import { setStuffId } from './actions.js';
 import { connect } from 'react-redux';

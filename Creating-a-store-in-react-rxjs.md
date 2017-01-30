@@ -51,7 +51,7 @@ const mapStateToProps = (state) => ({
   stuffId: state.stuffReducer.stuffId
 });
 
-const mapDispatchToProps = (dispatch) => ({
+const mapDispatchToProps = ({
   setStuffId
 });
 

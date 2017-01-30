@@ -3,8 +3,7 @@ Content:
 1. How React+Redux works
 2. How React+RxJS works
 
-
-### 1. How Redux works
+### 1. How React+Redux works
 
 In react-redux, you will usually have three parts for tracking and updating application state:
 
